@@ -1,0 +1,61 @@
+Response_ID,Response_Text,Type,Empathy,Ownership,Blame,Timeline,Framing,Sentiment,Fairness_Index,Escalation_Risk
+1,The delay occurred due to air traffic congestion. We appreciate your understanding. Customer support was not helpful.,Policy,8,0,4,5,0,-0.125,5.95,High
+2,We acknowledge the delay and understand how frustrating this must have been. We are offering meal vouchers to offset the inconvenience. The app did not provide clear updates.,Behavioural,12,5,0,10,10,-0.15000000000000002,11.25,High
+3,"We regret the inconvenience caused due to weather conditions. As per policy, compensation is not applicable. The delay kept getting extended every hour.",Policy,8,0,8,5,0,-0.125,5.15,High
+4,We take responsibility for the disruption and will ensure priority boarding on your next flight. There was no proper communication at the airport.,Behavioural,0,5,0,5,5,0.0,6.75,High
+5,The delay occurred due to air traffic congestion. We appreciate your understanding. Customer support was not helpful.,Policy,8,0,4,5,0,-0.125,5.95,High
+6,We acknowledge the delay and understand how frustrating this must have been. We are offering meal vouchers to offset the inconvenience. I was informed very late about the cancellation.,Behavioural,12,5,0,5,10,-0.395,10.5,High
+7,The disruption was caused by technical reasons and is outside compensation policy. The app did not provide clear updates.,Policy,0,0,0,15,0,0.03333333333333333,6.25,High
+8,We recognize the inconvenience caused and are committed to improving your experience moving forward. Customer support was not helpful.,Behavioural,4,5,0,5,0,0.0,7.0,High
+9,"We regret the inconvenience caused due to weather conditions. As per policy, compensation is not applicable. I was informed very late about the cancellation.",Policy,8,0,8,5,0,-0.2575,5.15,High
+10,We sincerely apologize for the delay and appreciate your patience. Your refund will reflect by March 5th. I had a connecting international flight.,Behavioural,8,0,0,15,0,0.25,8.25,High
+11,The disruption was caused by technical reasons and is outside compensation policy. This caused me to miss an important meeting.,Policy,0,0,0,10,0,0.13333333333333333,5.5,High
+12,We recognize the inconvenience caused and are committed to improving your experience moving forward. My family was traveling with small children.,Behavioural,4,5,0,5,0,-0.25,7.0,High
+13,The delay occurred due to air traffic congestion. We appreciate your understanding. The app did not provide clear updates.,Policy,8,0,4,10,0,-0.012500000000000004,6.7,High
+14,We sincerely apologize for the delay and appreciate your patience. Your refund will reflect by March 5th. I had a connecting international flight.,Behavioural,8,0,0,15,0,0.25,8.25,High
+15,"As per airline regulations, no refund is applicable in this case. I was informed very late about the cancellation.",Policy,0,0,0,5,0,-0.39,4.75,High
+16,We understand how disruptive this delay was and sincerely apologize for the inconvenience. We take responsibility for your experience. There was no proper communication at the airport.,Behavioural,16,5,0,5,0,0.25,10.0,High
+17,"We regret the inconvenience caused due to weather conditions. As per policy, compensation is not applicable. This caused me to miss an important meeting.",Policy,8,0,8,5,0,0.1375,5.15,High
+18,We understand how disruptive this delay was and sincerely apologize for the inconvenience. We take responsibility for your experience. There was no proper communication at the airport.,Behavioural,16,5,0,5,0,0.25,10.0,High
+19,"Due to operational constraints beyond our control, your flight was delayed. I was informed very late about the cancellation.",Policy,0,0,8,5,0,-0.2575,3.1500000000000004,High
+20,We understand how disruptive this delay was and sincerely apologize for the inconvenience. We take responsibility for your experience. The delay kept getting extended every hour.,Behavioural,16,5,0,5,0,0.5,10.0,High
+21,"As per airline regulations, no refund is applicable in this case. This caused me to miss an important meeting.",Policy,0,0,0,5,0,0.4,4.75,High
+22,We sincerely apologize for the delay and appreciate your patience. Your refund will reflect by March 5th. There was no proper communication at the airport.,Behavioural,8,0,0,15,0,0.25,8.25,High
+23,"As per airline regulations, no refund is applicable in this case. The app did not provide clear updates.",Policy,0,0,0,10,0,0.09999999999999999,5.5,High
+24,We sincerely apologize for the delay and appreciate your patience. Your refund will reflect by March 5th. There was no proper communication at the airport.,Behavioural,8,0,0,15,0,0.25,8.25,High
+25,The disruption was caused by technical reasons and is outside compensation policy. I was informed very late about the cancellation.,Policy,0,0,0,10,0,-0.13,5.5,High
+26,We understand how disruptive this delay was and sincerely apologize for the inconvenience. We take responsibility for your experience. The delay kept getting extended every hour.,Behavioural,16,5,0,5,0,0.5,10.0,High
+27,"We regret the inconvenience caused due to weather conditions. As per policy, compensation is not applicable. This caused me to miss an important meeting.",Policy,8,0,8,5,0,0.1375,5.15,High
+28,We recognize the inconvenience caused and are committed to improving your experience moving forward. The app did not provide clear updates.,Behavioural,4,5,0,10,0,0.09999999999999999,7.75,High
+29,"As per airline regulations, no refund is applicable in this case. Customer support was not helpful.",Policy,0,0,0,5,0,0.0,4.75,High
+30,We recognize the inconvenience caused and are committed to improving your experience moving forward. Customer support was not helpful.,Behavioural,4,5,0,5,0,0.0,7.0,High
+31,"As per airline regulations, no refund is applicable in this case. The delay kept getting extended every hour.",Policy,0,0,0,5,0,0.0,4.75,High
+32,We recognize the inconvenience caused and are committed to improving your experience moving forward. The app did not provide clear updates.,Behavioural,4,5,0,10,0,0.09999999999999999,7.75,High
+33,The disruption was caused by technical reasons and is outside compensation policy. I was informed very late about the cancellation.,Policy,0,0,0,10,0,-0.13,5.5,High
+34,We understand how disruptive this delay was and sincerely apologize for the inconvenience. We take responsibility for your experience. My family was traveling with small children.,Behavioural,16,5,0,5,0,0.125,10.0,High
+35,"We regret the inconvenience caused due to weather conditions. As per policy, compensation is not applicable. I was informed very late about the cancellation.",Policy,8,0,8,5,0,-0.2575,5.15,High
+36,We sincerely apologize for the delay and appreciate your patience. Your refund will reflect by March 5th. My family was traveling with small children.,Behavioural,8,0,0,10,0,0.125,7.5,High
+37,"Due to operational constraints beyond our control, your flight was delayed. Customer support was not helpful.",Policy,0,0,8,5,0,-0.125,3.1500000000000004,High
+38,We recognize the inconvenience caused and are committed to improving your experience moving forward. Customer support was not helpful.,Behavioural,4,5,0,5,0,0.0,7.0,High
+39,"We regret the inconvenience caused due to weather conditions. As per policy, compensation is not applicable. This caused me to miss an important meeting.",Policy,8,0,8,5,0,0.1375,5.15,High
+40,We understand how disruptive this delay was and sincerely apologize for the inconvenience. We take responsibility for your experience. The app did not provide clear updates.,Behavioural,16,5,0,10,0,0.3,10.75,High
+41,"As per airline regulations, no refund is applicable in this case. There was no proper communication at the airport.",Policy,0,0,0,5,0,0.0,4.75,High
+42,We recognize the inconvenience caused and are committed to improving your experience moving forward. Customer support was not helpful.,Behavioural,4,5,0,5,0,0.0,7.0,High
+43,"Due to operational constraints beyond our control, your flight was delayed. There was no proper communication at the airport.",Policy,0,0,8,5,0,-0.0625,3.1500000000000004,High
+44,We sincerely apologize for the delay and appreciate your patience. Your refund will reflect by March 5th. The delay kept getting extended every hour.,Behavioural,8,0,0,10,0,0.5,7.5,High
+45,The disruption was caused by technical reasons and is outside compensation policy. I was informed very late about the cancellation.,Policy,0,0,0,10,0,-0.13,5.5,High
+46,We take responsibility for the disruption and will ensure priority boarding on your next flight. I was informed very late about the cancellation.,Behavioural,0,5,0,5,5,-0.195,6.75,High
+47,"As per airline regulations, no refund is applicable in this case. I had a connecting international flight.",Policy,0,0,0,5,0,0.0,4.75,High
+48,We take responsibility for the disruption and will ensure priority boarding on your next flight. The app did not provide clear updates.,Behavioural,0,5,0,10,5,0.049999999999999996,7.5,High
+49,The disruption was caused by technical reasons and is outside compensation policy. I had a connecting international flight.,Policy,0,0,0,10,0,0.0,5.5,High
+50,We understand how disruptive this delay was and sincerely apologize for the inconvenience. We take responsibility for your experience. The delay kept getting extended every hour.,Behavioural,16,5,0,5,0,0.5,10.0,High
+51,"Due to operational constraints beyond our control, your flight was delayed. Customer support was not helpful.",Policy,0,0,8,5,0,-0.125,3.1500000000000004,High
+52,We recognize the inconvenience caused and are committed to improving your experience moving forward. Customer support was not helpful.,Behavioural,4,5,0,5,0,0.0,7.0,High
+53,The delay occurred due to air traffic congestion. We appreciate your understanding. I had a connecting international flight.,Policy,8,0,4,5,0,-0.0625,5.95,High
+54,We acknowledge the delay and understand how frustrating this must have been. We are offering meal vouchers to offset the inconvenience. Customer support was not helpful.,Behavioural,12,5,0,5,10,-0.4,10.5,High
+55,"We regret the inconvenience caused due to weather conditions. As per policy, compensation is not applicable. I had a connecting international flight.",Policy,8,0,8,5,0,-0.0625,5.15,High
+56,We take responsibility for the disruption and will ensure priority boarding on your next flight. My family was traveling with small children.,Behavioural,0,5,0,5,5,-0.125,6.75,High
+57,The disruption was caused by technical reasons and is outside compensation policy. This caused me to miss an important meeting.,Policy,0,0,0,10,0,0.13333333333333333,5.5,High
+58,We take responsibility for the disruption and will ensure priority boarding on your next flight. The delay kept getting extended every hour.,Behavioural,0,5,0,5,5,0.0,6.75,High
+59,"As per airline regulations, no refund is applicable in this case. The app did not provide clear updates.",Policy,0,0,0,10,0,0.09999999999999999,5.5,High
+60,We recognize the inconvenience caused and are committed to improving your experience moving forward. This caused me to miss an important meeting.,Behavioural,4,5,0,5,0,0.4,7.0,High
